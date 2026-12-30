@@ -1,0 +1,20 @@
+{
+ "casa_v3_model.json.gz.enc": {
+  "bytes": 3755748,
+  "sha256": "475d36548344471254fb9fd68e9758bbf8af387dcdc102bb9c901e09e8b5d92b",
+  "plain_sha256": "117ce818d1cbf21503f8f106f6de4e0b731df30b966945e1ed78e0e4b2e4f92d",
+  "plain_bytes": 10263516
+ },
+ "casa_v3_history.json.gz.enc": {
+  "bytes": 224970,
+  "sha256": "fe4d9ca57f8a226226e8291c557ada5bdf9462a8d01d50ca03683d25974e855f",
+  "plain_sha256": "7682239ea024ec1d9ef1b3f4b1af51185f4c24678ea9abc592559112fe2040d9",
+  "plain_bytes": 1968709
+ },
+ "default_mix.json.gz.enc": {
+  "bytes": 2375,
+  "sha256": "45dfa1063cdebc46fbfed0ec24dcd1b0e1ca4d07ccdb9ac72ad73c982fc5872c",
+  "plain_sha256": "f1fb4939899b2eaf988a6c61dd58bdca30afc873c030b1a2c31bdf9bf8b0a12c",
+  "plain_bytes": 41455
+ }
+}
